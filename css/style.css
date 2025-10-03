@@ -1,0 +1,309 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+background: url(../img/background.jpg);
+background-attachment: fixed;
+background-size: cover;
+position: relative;
+}
+
+nav{
+
+background: #222;
+height: 100px;
+padding: 30px;
+
+}
+
+nav strong{
+
+float: left;
+color: #fff;
+font-size: 25px;
+
+}
+
+nav strong{cursor: pointer;}
+
+nav strong span{color:#d00000;}
+
+.nav-links{
+
+list-style: none;
+float: right;
+
+}
+
+.nav-links li{
+
+display: inline-block;
+
+}
+
+.nav-links li a{
+
+text-decoration: none;
+color: #fff;
+font-size: 25px;
+margin-right: 20px;
+
+}
+
+.nav-links li a:hover{color: aqua;}
+
+.row {
+
+padding: 20px;
+
+}
+
+.row .card{
+
+margin: 40px auto;
+
+}
+
+.btn i {
+
+padding: 5px;
+
+}
+
+.red i{
+
+color: #fff;
+
+}
+
+.red .fas{
+
+  color: #e63946;
+
+}
+
+.nav-links .active a{color: aqua;}
+
+.carousel {
+
+width: 70%;
+margin:20px auto;
+
+}
+
+.best{
+ margin:auto;
+}
+
+.top{
+
+margin-top: 40px;
+
+}
+
+.best h1{
+
+padding: 5px 0;
+font-size: 30px;
+
+}
+
+.card{
+
+  border: none;
+
+}
+
+.card2{
+
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 0.25rem;
+
+}
+
+.width{
+
+padding: 20px;
+height: 270px;
+margin:10px auto;
+
+}
+
+header{
+
+padding: 5px; 
+width: 100%;
+background: #eee;
+height: 10vh;
+position: relative;
+
+}
+
+.search{
+
+padding: 15px 0 15px 10px;
+width: 400px;
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+background: #fff;
+border-radius: 12px;
+
+}
+
+.search input {
+
+border: none;
+outline: none;
+width: 90%;
+
+}
+
+.search i{
+
+  cursor: pointer;
+  text-align: center;
+  direction:rtl;
+  
+  }
+
+@media screen and (max-width:768px){
+
+.nav-links{
+
+position:fixed;
+top: 0;
+left: -100%;
+width: 70%;
+height: 100%;
+background: #333;
+display: flex;
+align-items: center;
+justify-content: space-around;
+margin: auto;
+flex-direction: column;
+z-index: 9999999;
+transition: 1s;
+
+}
+
+.hamburger{
+
+    position: relative;
+    float: right;
+    border: 2px solid #ccc;
+    width: 45px;
+    height: 45px;
+   
+}
+
+.hamburger .line{
+
+width: 30px;
+height: 3px;
+background: #fff;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+transition: .5s;
+}
+
+.hamburger .line::before{
+
+    content: " ";
+    width: 30px;
+    height: 3px;
+    background: #fff;
+    position: absolute;
+    transform: translateY(-10px);
+    transition: .5s;
+    }
+
+    .hamburger:hover{cursor: pointer;}
+
+    .hamburger .line::after{
+
+        content: " ";
+        width: 30px;
+        height: 3px;
+        background: #fff;
+        position: absolute;
+        transform: translateY(10px);
+        transition: .5s;
+        }
+
+        .hamburger.active .line{
+
+            background: rgba(0,0,0,0);
+            transition: .5s;
+
+        }
+
+        .hamburger.active .line::before{
+  
+            transform: translateY(0px) rotate(45deg);
+            transition: .5s;
+          
+          }
+          
+          .hamburger.active .line::after{
+          
+            transform: translateY(0px)  rotate(-45deg);
+            transition: .5s;
+            
+            }
+
+            .nav-links.open {
+               position: fixed;
+               left: 0;
+               transition: .8s;
+              }
+              
+  
+              .carousel-inner{
+
+                height: auto;
+
+              }
+
+              .carousel-item img{
+
+                height: 300px;
+
+              }
+
+              .carousel {
+
+                width: 100%;
+                margin: 0;
+                
+                }
+
+                .search{
+
+                  padding: 10px 0 10px 10px;
+                  width: 300px;
+                  height:40px ;
+                  margin: auto;
+                  background: #fff;
+                  border-radius: 12px;
+                  
+                  }
+                  header{
+
+                    
+                    width: 100%;
+                    background: #eee;
+                    height: 10vh;
+                    
+                    }
+
+                }
+
+
